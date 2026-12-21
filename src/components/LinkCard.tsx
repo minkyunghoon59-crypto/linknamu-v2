@@ -27,7 +27,7 @@ export function LinkCard({ link }: LinkCardProps) {
       rel="noopener noreferrer"
       onClick={handleClick}
       onAuxClick={handleAuxClick}
-      className="flex min-h-14 w-full items-center justify-center rounded-xl border border-stone-300 bg-white px-5 py-4 text-center font-medium transition-colors hover:border-emerald-700 hover:bg-emerald-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 active:bg-emerald-100 dark:border-stone-700 dark:bg-stone-800 dark:hover:border-emerald-400 dark:hover:bg-stone-700 dark:active:bg-stone-600"
+      className="flex min-h-16 w-full items-center justify-center rounded-3xl border border-white/70 bg-white/45 px-6 py-5 text-center font-semibold shadow-glass backdrop-blur-xl backdrop-saturate-150 transition-colors duration-200 hover:bg-white/70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-800 active:bg-white/80 motion-reduce:transition-none dark:border-white/15 dark:bg-white/[0.08] dark:shadow-glass-dark dark:hover:bg-white/[0.14] dark:focus-visible:outline-emerald-300 dark:active:bg-white/20"
     >
       {link.title}
       <span className="sr-only"> (새 탭에서 열림)</span>

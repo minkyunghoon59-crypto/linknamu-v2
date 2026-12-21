@@ -11,11 +11,11 @@ export interface LinkItem {
   url: string;
 }
 
-// TODO: 사진과 LinkedIn, Blog 주소는 아직 더미 값. 실제 값으로 교체
+// TODO: LinkedIn, Blog 주소는 아직 더미 값. 실제 값으로 교체
 export const profile: Profile = {
   name: "민경훈",
   bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
-  imageSrc: "/profile-placeholder.svg",
+  imageSrc: "/avatar.png",
 };
 
 export const links: LinkItem[] = [

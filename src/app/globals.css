@@ -5,14 +5,35 @@
 @layer base {
   :root {
     color-scheme: light;
+    --page-base: #fdeee0;
+    --page-gradient: radial-gradient(90% 55% at 100% 38%, #ffd0b0 0%, transparent 70%),
+      radial-gradient(80% 50% at 0% 78%, #ffc9b5 0%, transparent 70%),
+      linear-gradient(170deg, #fffaf0 0%, #fff0df 45%, #ffdcc4 100%);
   }
 
   .dark {
     color-scheme: dark;
+    --page-base: #241a17;
+    --page-gradient: radial-gradient(90% 55% at 100% 38%, #5a3529 0%, transparent 70%),
+      radial-gradient(80% 50% at 0% 78%, #4d2c2a 0%, transparent 70%),
+      linear-gradient(170deg, #2a1f1b 0%, #241a17 45%, #33211b 100%);
+  }
+
+  html {
+    background-color: var(--page-base);
+  }
+
+  /* 모바일 사파리에서 background-attachment: fixed가 불안정해 고정 레이어로 깐다. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: var(--page-gradient);
   }
 
   body {
-    font-family: "Pretendard", -apple-system, BlinkMacSystemFont,
+    font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont,
       "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
     word-break: keep-all;
   }

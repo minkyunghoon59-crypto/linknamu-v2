@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { profile } from "@/data/profile";
+import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -24,7 +25,7 @@ interface RootLayoutProps {
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="ko" suppressHydrationWarning>
-      <body className="bg-stone-50 text-stone-900 antialiased dark:bg-stone-900 dark:text-stone-50">
+      <body className="text-stone-800 antialiased dark:text-orange-50">
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {children}
       </body>
